@@ -1192,6 +1192,7 @@ A categorized directory of Model Context Protocol (MCP) servers for connecting A
 - [Posthive](https://github.com/AstaBlackClove/posthive) - Self-hosted social media scheduling and publishing with MCP tools for managing posts.
 - [Velog MCP](https://github.com/milcho0604/velog-mcp) - Reads, drafts, publishes, and backs up Velog articles.
 - [Wenyan MCP Server](https://github.com/caol64/wenyan-mcp) - Formats Markdown and prepares content for publication to WeChat and other supported platforms.
+- [LinkDigest](https://github.com/jcaiagent7143-ui/linkdigest-mcp) - Hosted MCP server that reads Xiaohongshu (RedNote), Douyin, Bilibili, TikTok, YouTube, Weibo and X links as text: timed transcript, text in images and frames, caption and comments. Paid credits, 5 free on sign-up. [Website](https://linkdigest.dev/?ref=habitoai)
 
 ### Sports and Fitness
 
